@@ -68,4 +68,5 @@ To make an image of the Mandelbrot set in Python, we perform the iteration for a
     plt.show()
     stop = timeit.default_timer()
     print(stop - start)
-![](https://www.dropbox.com/s/328jhx0ihu56twv/mandelbrot_set.png?dl=0)
+
+![Mandelbrot Set](2017-cmp/img/mandelbrot_set.png)
