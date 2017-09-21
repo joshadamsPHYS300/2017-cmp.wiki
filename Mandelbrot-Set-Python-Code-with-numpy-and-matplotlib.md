@@ -48,6 +48,7 @@ Example 1:
     plt.imshow(mandelb_set,extent=[x[0],x[-1],y[0],y[-1]],cmap='hot')
     plt.show()
 
+![](https://raw.githubusercontent.com/joshadamsPHYS300/2017-cmp/master/img/mandelbrot_set1.png)
 
 Example 2:
     import numpy as np
