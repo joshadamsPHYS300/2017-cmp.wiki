@@ -21,8 +21,35 @@ complex plane at position c is not in the Mandelbrot set, otherwise it is in the
 In order to use this definition, one would have to iterate infinitely many times to prove that a point is in the Mandelbrot set, since a point is in the set only if the iteration never passes |_z_| = 2. In practice; however, one usually just performs some large number of iterations, and if |_z_| has not exceeded 2 by that point then,
 we call the result good enough.
 
-To make an image of the Mandelbrot set in Python, we perform the iteration for all values of _c = x + iy_ on an _N x N_ grid spanning the region where _−2 ≤ x ≤ 2_ and _−2 ≤ y ≤ 2_, and make a density plot. 
+To make an image of the Mandelbrot set in Python, we perform the iteration for all values of _c = x + iy_ on an _N x N_ grid spanning the region where _−2 ≤ x ≤ 2_ and _−2 ≤ y ≤ 2_, and make a density plot. Although there are a variety of ways to approach this task in Python, below are two very different examples of the Mandelbrot set.
 
+Example 1:
+    import numpy as np
+    from matplotlib import pyplot as plt
+    from matplotlib import colors
+
+    x = np.linspace(-1.5,-.5,200)
+    y = np.linspace(-.5,.5,200)
+
+    c = np.empty((200,200), complex)
+    z = 0
+    mandelb_set = np.empty((200,200),int)
+
+    for it in range(200):
+    for i in range(200):
+        c[it,i] = x[i] + 1j*y[it]
+        z = 0
+        for k in range(100):
+            z = z**2 + c[it,i]
+            mandelb_set[it,i] = 100
+            if np.absolute(z) >=2:
+                mandelb_set[it,i] = k + 1
+                break
+    plt.imshow(mandelb_set,extent=[x[0],x[-1],y[0],y[-1]],cmap='hot')
+    plt.show()
+
+
+Example 2:
     import numpy as np
     from matplotlib import colors, pyplot
     import time it
