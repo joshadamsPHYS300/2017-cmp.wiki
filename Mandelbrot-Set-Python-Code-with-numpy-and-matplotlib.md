@@ -24,6 +24,7 @@ we call the result good enough.
 To make an image of the Mandelbrot set in Python, we perform the iteration for all values of _c = x + iy_ on an _N x N_ grid spanning the region where _−2 ≤ x ≤ 2_ and _−2 ≤ y ≤ 2_, and make a density plot. Although there are a variety of ways to approach this task in Python, below are two very different examples of the Mandelbrot set.
 
 Example 1:
+    
     import numpy as np
     from matplotlib import pyplot as plt
     from matplotlib import colors
@@ -51,6 +52,7 @@ Example 1:
 ![](https://raw.githubusercontent.com/joshadamsPHYS300/2017-cmp/master/img/mandelbrot_set1.png)
 
 Example 2:
+    
     import numpy as np
     from matplotlib import colors, pyplot
     import time it
