@@ -52,7 +52,7 @@ plt.show()`
 
 Example 2:
     
-import numpy as np
+    'import numpy as np
 from matplotlib import colors, pyplot
 import timeit
 
@@ -96,7 +96,7 @@ if __name__ == '__main__':
 
     plt.show()
     stop = timeit.default_timer()
-    print(stop - start)
+    print(stop - start)'
 
 
 ![](https://raw.githubusercontent.com/joshadamsPHYS300/2017-cmp/master/img/mandelbrot_set.png)
