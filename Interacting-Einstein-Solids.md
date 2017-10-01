@@ -47,13 +47,6 @@ NA= 300 , qA= 40 ,NB= 200 , qB= 60  Multiplicity is 8.091930634801982e+111
 For the second exercise, we seek to calculate the multiplicity as a function of _q<A>_, when _N<sub>A_ = 3000, _N<sub>B_ = 2000, and _q<sub>total_ = 100. Using the same coding, "def factorial," will yield an error of "maximum recursion depth exceeded in comparison." To avoid such an error, we simply import "factorial" from "math" and call upon the function within the code. This method is provided in the following:
 ```
 from math import factorial
-#def factorial(z):
-#    if z == 0:
-#        return 1
-#    else:
-#        return z * factorial(z-1)
-#    good_z = False
-    
 def calc_omega1approx(NA,qA):
      return exp(log(factorial(qA+NA-1)) - log(factorial(qA)) - log(factorial(NA-1))) #approximation when N>>q
 
