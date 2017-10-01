@@ -1,1 +1,42 @@
-in progress...
+In progress...
+
+Ω(N, q) = \binom{q+N-1}{q} = \frac{(q+N-1)!}{q!(N-1)!}
+
+Considering two interacting Einstein solids:
+
+Assuming that A and B are weakly coupled (just like ideal gas), the individual energies of the solids, _q<sub>A_ and _q<sub>B_ will change slowly. Under this assumption, the total number of energies -q<total>_ will be simply the sum of  _q<sub>A_ and _q<sub>B_.
+
+For the first exercise, we seek to calculate the multiplicity as a function of _q<A>_, when _N<sub>A_ = 300, _N<sub>B_ = 200, and_q<sub>total_ = 100.
+```
+import matplotlib.pyplot as plt
+from math import log, exp
+
+def factorial(z):
+    if z == 0:
+        return 1
+    else:
+        return z * factorial(z-1)
+    good_z = False
+    
+def calc_omega1(NA,qA):
+    return factorial(qA+NA-1)/(factorial(qA)*factorial(NA-1))
+
+NA = 300
+good_qA = False
+while good_qA is False:        
+    qA=int(input("type a value for qA energy units: "))
+    if qA<0:
+        print ("qA must be a positive integer!")
+    else:
+        good_qA = True
+        
+def calc_omega2(NB,qB):
+    return factorial(qB+NB-1)/(factorial(qB)*factorial(NB-1))
+
+NB = 200
+qB = 100-qA
+
+def omega_w(qA):
+    return calc_omega1(NA,qA)*calc_omega2(NB,qB)
+print ("NA=",NA, ", qA=",qA,",NB=",NB, ", qB=",qB, ' Multiplicity is', omega_w(qA), "")
+```
