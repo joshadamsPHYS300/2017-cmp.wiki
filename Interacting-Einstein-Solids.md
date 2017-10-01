@@ -4,9 +4,9 @@ In progress...
 
 Considering two interacting Einstein solids:
 
-Assuming that A and B are weakly coupled (just like ideal gas), the individual energies of the solids, _q<sub>A_ and _q<sub>B_ will change slowly. Under this assumption, the total number of energies -q<total>_ will be simply the sum of  _q<sub>A_ and _q<sub>B_.
+Assuming that A and B are weakly coupled (just like ideal gas), the individual energies of the solids, _q<sub>A_ and _q<sub>B_ will change slowly. Under this assumption, the total number of energies _q<sub>total_ will be simply the sum of  _q<sub>A_ and _q<sub>B_.
 
-For the first exercise, we seek to calculate the multiplicity as a function of _q<A>_, when _N<sub>A_ = 300, _N<sub>B_ = 200, and_q<sub>total_ = 100.
+For the first exercise, we seek to calculate the multiplicity as a function of _q<A>_, when _N<sub>A_ = 300, _N<sub>B_ = 200, and _q<sub>total_ = 100.
 ```
 import matplotlib.pyplot as plt
 from math import log, exp
@@ -40,3 +40,7 @@ def omega_w(qA):
     return calc_omega1(NA,qA)*calc_omega2(NB,qB)
 print ("NA=",NA, ", qA=",qA,",NB=",NB, ", qB=",qB, ' Multiplicity is', omega_w(qA), "")
 ```
+Arbitrarily, we choose to make _q<A>_ to be a value of 40, which yields:
+type a value for qA energy units: 40
+NA= 300 , qA= 40 ,NB= 200 , qB= 60  Multiplicity is 8.091930634801982e+111 
+
