@@ -72,7 +72,7 @@ NA= 3000 , qA= 40 ,NB= 2000 , qB= 60  Multiplicity is 6.424644088097059e+207
 
 We now seek to provide a visual representation in the form of a plot, showing multiplicity as a function of _q<A>_:
 
-'''
+```
 import matplotlib.pyplot as plt
 from math import factorial
 
@@ -110,4 +110,4 @@ while good_qA is False:
     plt.ylabel('$\Omega(qA)$')
 
     plt.show()
-'''
+```
