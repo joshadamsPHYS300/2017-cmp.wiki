@@ -1,7 +1,3 @@
-In progress...
-
-Ω(N, q) = \binom{q+N-1}{q} = \frac{(q+N-1)!}{q!(N-1)!}
-
 Considering two interacting Einstein solids:
 
 Assuming that A and B are weakly coupled (just like ideal gas), the individual energies of the solids, _q<sub>A_ and _q<sub>B_ will change slowly. Under this assumption, the total number of energies _q<sub>total_ will be simply the sum of  _q<sub>A_ and _q<sub>B_.
